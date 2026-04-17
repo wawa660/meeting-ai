@@ -4,7 +4,7 @@ import { Inter } from "next/font/google"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import { Toaster } from "sonner"
-import Titlebar from "@/components/ui/titlebar"
+import { FloatingAssistant } from "@/components/floating-assistant"
 
 const inter = Inter({ subsets: ["latin"] })
 
@@ -25,11 +25,11 @@ export default function RootLayout({
         <div className="h-full">
           <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
 
-            <Titlebar />
       
             {children}
               
             <Toaster position="top-right" />
+            <FloatingAssistant />
           </ThemeProvider>
         </div>  
       </body>
